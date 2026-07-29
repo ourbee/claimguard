@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 // Runs ONLY in the browser. Decides whether a PDF has a real text layer
 // (send as-is, cheap) or is a scan (render its pages to images so the vision
 // model can read them). This is what lets scanned hospital bills work without

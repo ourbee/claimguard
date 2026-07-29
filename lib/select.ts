@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 // Keeps the prompt inside the active AI provider's free-tier token budget
 // (generous on Gemini, tight on Groq — see lib/models.ts) by sending only the
 // parts of each document that matter.

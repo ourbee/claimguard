@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 /* ==========================================================================
    ClaimGuard design tokens
    Palette: ledger paper + carbon ink + rejection-red / approval-green stamps
@@ -632,6 +637,18 @@ footer p {
 .credit a {
   color: var(--accent-gold);
   font-weight: 600;
+}
+
+.credit a:hover,
+.credit a:focus-visible {
+  color: var(--ink);
+  text-decoration-thickness: 2px;
+}
+
+.copyright {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  opacity: 0.8;
 }
 
 /* ---------- print: only the report ---------- */

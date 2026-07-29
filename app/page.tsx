@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -659,11 +664,16 @@ export default function Home() {
           service (Google Gemini or Groq) for analysis — nothing is stored by this app. Free to use, with a daily analysis limit.
         </p>
         <p className="credit">
-          Created by Ritwik Balo ·{" "}
+          Created by{" "}
+          <a href="https://github.com/ourbee" target="_blank" rel="noopener noreferrer">
+            Ritwik Balo
+          </a>{" "}
+          ·{" "}
           <a href={COFFEE_URL} target="_blank" rel="noopener noreferrer">
             ☕ Buy me a coffee
           </a>
         </p>
+        <p className="copyright">© 2026 Ritwik Balo. All rights reserved.</p>
       </footer>
     </main>
   );

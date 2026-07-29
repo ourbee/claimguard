@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 import { NextRequest, NextResponse } from "next/server";
 import { extractDocument, UserFacingError, MAX_FILE_BYTES } from "@/lib/extract";
 import { SYSTEM_PROMPT, wrapDocument } from "@/lib/prompt";

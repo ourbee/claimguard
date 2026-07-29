@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 // Provider + model selection with automatic fallback.
 //
 // ClaimGuard can talk to two free AI providers through the same

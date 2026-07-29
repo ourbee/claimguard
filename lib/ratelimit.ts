@@ -1,3 +1,8 @@
+/*
+ * Copyright © 2026 Ritwik Balo. All rights reserved.
+ * https://github.com/ourbee
+ */
+
 // Best-effort, in-memory, per-IP rate limiting. No database (the app's privacy
 // promise), so counters live in the warm serverless instance. That's imperfect
 // — a cold start resets them — but it stops casual scripting and accidental
