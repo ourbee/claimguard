@@ -408,6 +408,15 @@ export default function Home() {
         drafts the email you send back.
       </p>
 
+      <p className="submit-note privacy-note no-print">
+        <strong>Before you upload:</strong> hide names, phone numbers, and policy or ID numbers if you can.
+        ClaimGuard does not keep your documents, but it sends them to an outside AI service (Google Gemini or
+        Groq). On Google&rsquo;s free plan, Google may use them to improve its products, and human reviewers may read them.{" "}
+        <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">
+          Google&rsquo;s terms
+        </a>
+      </p>
+
       <div className="dossier no-print">
         {SLOTS.map((slot) => (
           <div className="slot" key={slot.key}>
@@ -499,9 +508,6 @@ export default function Home() {
         <button className="stamp-btn" onClick={handleSubmit} disabled={working}>
           {working ? "Analyzing…" : "Analyze my claim"}
         </button>
-        <span className="submit-note">
-          Processed in memory and analyzed by a free AI service (Google Gemini or Groq) — never stored, by us or anyone.
-        </span>
       </div>
 
       <div aria-live="polite" className="no-print">
@@ -660,8 +666,9 @@ export default function Home() {
       <footer>
         <p>
           ClaimGuard gives analytical support, not legal advice. Verify clause references against your own
-          policy document before relying on them. Documents are processed in memory and sent to a free AI
-          service (Google Gemini or Groq) for analysis — nothing is stored by this app. Free to use, with a daily analysis limit.
+          policy document before relying on them. This app does not store your documents, but it
+          sends them to an outside AI service (Google Gemini or Groq), which has its own rules on keeping and
+          using them. Free to use, with a daily analysis limit.
         </p>
         <p className="credit">
           Created by{" "}

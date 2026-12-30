@@ -54,7 +54,7 @@ export function checkRateLimit(ip: string): RateResult {
     return {
       allowed: false,
       message:
-        "You've reached today's limit for this free tool. Please come back tomorrow — your documents were not stored.",
+        "You've reached today's limit for this free tool. Please come back tomorrow — ClaimGuard has not kept your documents.",
     };
   }
   if (b.minuteCount >= PER_MINUTE) {

@@ -56,12 +56,12 @@ If Groq ever retires its AI models, see **MAINTENANCE.md** — that's a two-minu
 
 ## Privacy, honestly
 
-- Nothing is stored: no database, no file storage, no user accounts. Documents are
+- ClaimGuard itself stores nothing: no database, no file storage, no user accounts. Documents are
   processed in memory during the request and discarded.
-- Document text IS sent to the AI service (Google Gemini or Groq) for analysis.
-  Both state that API data is not used to train models (for Gemini's free tier,
-  Google may review samples for abuse/safety — avoid uploading documents with
-  Aadhaar or bank numbers, or black them out first). The app's footer says this plainly.
+- Documents ARE sent to the AI service (Google Gemini or Groq) for analysis. On
+  Gemini's free plan, Google may use them to improve its products and human reviewers
+  may read them (https://ai.google.dev/gemini-api/terms), so visitors are asked to hide
+  names, phone numbers and policy or ID numbers. A key on a paid Gemini plan avoids that.
 - Server logs never contain document contents — only error codes.
 
 ## What this app does NOT do

@@ -489,7 +489,7 @@ export async function POST(req: NextRequest) {
       // a single provider's daily limit just means the other one was tried.
       if (last && isDailyLimit(last) && failures.every((f) => isDailyLimit(f) || isAuthFailure(f))) {
         return friendly(
-          "Today's free analysis capacity has been used up. Please come back tomorrow — nothing you uploaded was stored.",
+          "Today's free analysis capacity has been used up. Please come back tomorrow — ClaimGuard has not kept your documents.",
           429
         );
       }
@@ -508,7 +508,7 @@ export async function POST(req: NextRequest) {
       // Everything else (rate blips, 503 congestion, timeouts, odd 5xx) is
       // transient: honest advice is simply to retry shortly.
       return friendly(
-        "The AI service is busy right now. Please wait a minute and try again — nothing you uploaded was stored.",
+        "The AI service is busy right now. Please wait a minute and try again — ClaimGuard has not kept your documents.",
         failures.some(isBusy) ? 429 : 502
       );
     }

@@ -262,6 +262,10 @@ button {
   color: var(--ink-soft);
 }
 
+.privacy-note {
+  margin: 0 0 18px;
+}
+
 .error-note {
   font-size: 0.88rem;
   color: var(--stamp-red);
